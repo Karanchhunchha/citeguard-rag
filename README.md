@@ -4,6 +4,7 @@
 ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-green)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Tests](https://img.shields.io/badge/tests-32%20passing-brightgreen)
+[![CI](https://github.com/Karanchhunchha/citeguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Karanchhunchha/citeguard-rag/actions/workflows/ci.yml)
 
 **Offline-first hybrid retrieval with citation verification and faithfulness evaluation.** No API key, no third-party packages — pure Python ≥ 3.10 standard library.
 
