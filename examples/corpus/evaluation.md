@@ -1,0 +1,2 @@
+# Evaluating Retrieval
+Recall at k measures the fraction of relevant documents found inside the top k results. Mean Reciprocal Rank rewards systems that place the first relevant result near the top of the ranking. Normalized Discounted Cumulative Gain rewards relevant results at higher ranks and penalizes relevant results buried lower. Labelled queries pair a question with the documents known to answer it. Evaluation should use held-out queries that were not used to tune the retriever.

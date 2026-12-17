@@ -1,0 +1,2 @@
+# AI Agents
+An AI agent plans steps, calls tools, observes the results, and decides what to do next. Tool calling lets a language model invoke functions such as search, calculators, and database queries. Agent memory stores past observations so later steps can reuse earlier findings. Guardrails limit what an agent may do, for example requiring human approval before sending email. Evaluation of agents checks task success, cost, latency, and safety violations.

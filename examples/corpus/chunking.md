@@ -1,0 +1,2 @@
+# Chunking Strategies
+Chunking splits long documents into smaller passages that fit inside a retrieval index and a language model context window. Sentence-aware chunking keeps sentences intact instead of cutting text in the middle of a thought. Overlapping chunks repeat a sentence at the boundary so context is not lost between neighbouring chunks. Chunk metadata should record the source file and character offsets so a citation can point back to the exact passage. Very small chunks lose context while very large chunks dilute relevance and waste context tokens.

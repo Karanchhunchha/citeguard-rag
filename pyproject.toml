@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citeguard-rag"
+version = "0.1.0"
+description = "Offline-first hybrid RAG with citation verification and faithfulness evaluation (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Karan Chhunchha" }]
+keywords = ["rag", "retrieval", "bm25", "citations", "faithfulness", "evaluation", "llm"]
+dependencies = []
+
+[project.scripts]
+citeguard = "citeguard.cli:main"
+
+[tool.setuptools]
+packages = ["citeguard"]

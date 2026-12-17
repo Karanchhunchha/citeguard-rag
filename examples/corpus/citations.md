@@ -1,0 +1,2 @@
+# Citations and Faithfulness
+A citation connects a generated claim to the retrieved passage that supports it. Faithfulness measures whether every claim in an answer is supported by the retrieved evidence. Groundedness scores how strongly the evidence supports each claim rather than only counting supported claims. Hallucinated citations look plausible but point to passages that do not contain the claimed fact. Citation verification checks that cited chunks exist and actually support the sentence that cites them.
