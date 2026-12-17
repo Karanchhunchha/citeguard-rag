@@ -37,7 +37,7 @@ flowchart LR
 ## Quickstart
 
 ```bash
-git clone <this-repo> && cd citeguard-rag
+git clone https://github.com/Karanchhunchha/citeguard-rag.git && cd citeguard-rag
 python -m citeguard index examples/corpus -o citeguard-index.json
 python -m citeguard query "How does hybrid retrieval combine BM25 and vector search?"
 python -m citeguard eval examples/eval_queries.json -k 3
